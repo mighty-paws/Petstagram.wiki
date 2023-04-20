@@ -10,8 +10,8 @@ Petstagram은 본인의 애완동물사진을 공유하고 애완동물관련 �
 <!--StartFragment-->
 
 박일범(parkilbeom) | 박원준(djswns7) | 배상우(bsw98) | 최예송(to06109) | 
--- | -- | -- | -- | --
-  |   |   |   |  
+-- | -- | -- | -- 
+  |   |   |     
 
 <!--EndFragment-->
 </body>
